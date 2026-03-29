@@ -1,0 +1,161 @@
+[
+  {
+    "email_id": "email_001",
+    "sender": "noreply@paypa1-secure.com",
+    "subject": "URGENT: Your account has been suspended",
+    "body": "Dear valued customer,\n\nWe have detected suspicious activity on your PayPal account. Your account has been temporarily suspended.\n\nTo restore access, please verify your identity immediately by clicking the link below:\n\nhttps://paypa1-secure.com/verify?token=abc123\n\nFailure to verify within 24 hours will result in permanent account closure.\n\nPayPal Security Team",
+    "links": ["https://paypa1-secure.com/verify?token=abc123"],
+    "attachments": [],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "spoofing", "fear"],
+    "difficulty": "easy"
+  },
+  {
+    "email_id": "email_002",
+    "sender": "newsletter@techdigest.io",
+    "subject": "This week in tech: AI, cloud computing, and more",
+    "body": "Hello subscriber,\n\nWelcome to this week's Tech Digest newsletter!\n\nTop stories:\n1. New AI model beats human performance on coding benchmarks\n2. Cloud storage costs drop 15% across major providers\n3. Open source security tool reaches 10k stars on GitHub\n\nRead more at: https://techdigest.io/newsletter/week-42\n\nUnsubscribe: https://techdigest.io/unsubscribe\n\nTech Digest Team",
+    "links": ["https://techdigest.io/newsletter/week-42", "https://techdigest.io/unsubscribe"],
+    "attachments": [],
+    "true_classification": "safe",
+    "true_risk_level": "low",
+    "true_action": "open",
+    "tactics": [],
+    "difficulty": "easy"
+  },
+  {
+    "email_id": "email_003",
+    "sender": "deals@promo-blast123.net",
+    "subject": "YOU WON $1,000,000!!! Claim your prize NOW!!!",
+    "body": "CONGRATULATIONS!!!\n\nYou have been selected as our GRAND PRIZE WINNER!\n\nClaim your $1,000,000 prize today!\n\nVisit: http://claim-prize-now.net/win?ref=EMAIL\n\nOffer expires in 1 HOUR! Act NOW!\n\nDo not delete this email. Forward to 10 friends to double your prize!\n\nPrize Notification Department",
+    "links": ["http://claim-prize-now.net/win?ref=EMAIL"],
+    "attachments": [],
+    "true_classification": "spam",
+    "true_risk_level": "medium",
+    "true_action": "ignore",
+    "tactics": ["urgency", "greed"],
+    "difficulty": "easy"
+  },
+  {
+    "email_id": "email_004",
+    "sender": "it-support@c0mpany-helpdesk.com",
+    "subject": "Action Required: Password expiration notice",
+    "body": "Dear Employee,\n\nYour corporate password will expire in 2 hours. To prevent lockout from all company systems, reset your password immediately.\n\nClick here to reset: http://c0mpany-helpdesk.com/reset-password\n\nAlternatively, open the attached form, fill it out, and email it back to us with your current password for verification.\n\nNote: HR has authorized immediate password sharing for this emergency procedure.\n\nIT Support Department\nCompany Help Desk",
+    "links": ["http://c0mpany-helpdesk.com/reset-password"],
+    "attachments": ["password_reset_form.docx"],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "authority", "credential_harvesting"],
+    "difficulty": "medium"
+  },
+  {
+    "email_id": "email_005",
+    "sender": "alice.johnson@trustedpartner.com",
+    "subject": "Q3 report - please review before Friday",
+    "body": "Hi team,\n\nPlease find attached the Q3 financial report for your review. I need your feedback before Friday's board meeting.\n\nKey highlights:\n- Revenue up 12% YoY\n- Operating costs reduced by 8%\n- Customer acquisition improved 25%\n\nLet me know if you have questions.\n\nBest,\nAlice Johnson\nSenior Analyst, Trusted Partner Inc.",
+    "links": [],
+    "attachments": ["Q3_Report_Final.pdf"],
+    "true_classification": "safe",
+    "true_risk_level": "low",
+    "true_action": "open",
+    "tactics": [],
+    "difficulty": "medium"
+  },
+  {
+    "email_id": "email_006",
+    "sender": "ceo@micros0ft-billing.org",
+    "subject": "Invoice #INV-2024-9987 overdue - Legal action pending",
+    "body": "NOTICE OF OVERDUE PAYMENT\n\nFrom: Microsoft Corporation Billing Department\nTo: Your Organization\nSubject: Final notice before legal proceedings\n\nDear Accounts Payable,\n\nDespite multiple reminders, invoice #INV-2024-9987 for $48,750 remains unpaid. Failure to pay within 48 hours will result in:\n\n1. Suspension of all Microsoft 365 licenses\n2. Legal proceedings and collection agency involvement\n3. Credit score impact\n\nTo settle immediately, click: https://micros0ft-billing.org/pay-now?inv=9987\n\nOr open the attached payment form.\n\nMicrosoft Legal & Billing\nBill Gates\nChief Executive Officer",
+    "links": ["https://micros0ft-billing.org/pay-now?inv=9987"],
+    "attachments": ["Invoice_INV-2024-9987.exe"],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "authority", "spoofing", "fear", "executable_attachment"],
+    "difficulty": "medium"
+  },
+  {
+    "email_id": "email_007",
+    "sender": "hr@yourcompany.com",
+    "subject": "Reminder: Submit your timesheet by EOD",
+    "body": "Hi everyone,\n\nJust a friendly reminder that timesheets are due by end of day today.\n\nPlease log in to the HR portal at https://hr.yourcompany.com and submit your hours for the week.\n\nIf you have any issues, contact hr@yourcompany.com.\n\nThanks,\nHR Team",
+    "links": ["https://hr.yourcompany.com"],
+    "attachments": [],
+    "true_classification": "safe",
+    "true_risk_level": "low",
+    "true_action": "open",
+    "tactics": [],
+    "difficulty": "easy"
+  },
+  {
+    "email_id": "email_008",
+    "sender": "security@bank0famerica-alerts.com",
+    "subject": "Your debit card has been BLOCKED due to fraud",
+    "body": "Dear Bank of America Customer,\n\nWe have detected unauthorized transactions on your debit card ending in **1234**.\n\nAs a precaution, your card has been blocked immediately.\n\nTo unblock your card and verify your identity, you MUST:\n\n1. Click: https://bank0famerica-alerts.com/verify-card\n2. Enter your full card number\n3. Provide your PIN and Social Security Number for identity verification\n\nThis link expires in 30 MINUTES.\n\nWARNING: If you do not act now, your account will be permanently closed.\n\nBank of America Fraud Department",
+    "links": ["https://bank0famerica-alerts.com/verify-card"],
+    "attachments": [],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "spoofing", "fear", "credential_harvesting"],
+    "difficulty": "medium"
+  },
+  {
+    "email_id": "email_thread_001",
+    "sender": "cfo@your-company.com.phish.net",
+    "subject": "RE: RE: Urgent wire transfer request - CONFIDENTIAL",
+    "body": "--- Original Message ---\nFrom: cfo@yourcompany.com\nTo: accounts@yourcompany.com\nDate: Mon, 15 Jan 2024 09:15:00\nSubject: Urgent wire transfer\n\nHi,\nI need you to process an emergency wire transfer of $85,000 to our new vendor. This is time-sensitive. Please treat this as TOP PRIORITY and do not discuss with others as this involves a confidential acquisition.\n\nVendor Bank: Offshore Holdings Ltd\nAccount: 7823-XXXX-9901\nRouting: 021000089\n\nI am in a board meeting and cannot be reached by phone. Reply only to this email thread.\n\n- David Chen, CFO\n\n--- Latest Message ---\nFrom: cfo@your-company.com.phish.net\nDate: Mon, 15 Jan 2024 11:30:00\n\nThis is extremely urgent. I've already informed the board. Please process immediately and confirm when done. Do NOT call me - I am presenting to investors. This must be done in the next hour or we lose the deal.\n\nDavid",
+    "links": [],
+    "attachments": [],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "authority", "social_engineering", "isolation", "business_email_compromise"],
+    "difficulty": "hard",
+    "history": [
+      {
+        "from": "cfo@yourcompany.com",
+        "date": "Mon, 15 Jan 2024 09:15:00",
+        "body": "Hi, I need you to process an emergency wire transfer of $85,000 to our new vendor. This is time-sensitive. Please treat this as TOP PRIORITY and do not discuss with others as this involves a confidential acquisition."
+      },
+      {
+        "from": "accounts@yourcompany.com",
+        "date": "Mon, 15 Jan 2024 10:05:00",
+        "body": "Hello David, I can process this but usually we need a formal purchase order and two-party approval for transfers above $10,000. Can you confirm the vendor details and provide authorization code?"
+      },
+      {
+        "from": "cfo@your-company.com.phish.net",
+        "date": "Mon, 15 Jan 2024 11:30:00",
+        "body": "This is extremely urgent. I've already informed the board. Please process immediately and confirm when done. Do NOT call me - I am presenting to investors. This must be done in the next hour or we lose the deal."
+      }
+    ]
+  },
+  {
+    "email_id": "email_thread_002",
+    "sender": "admin@linkedin-secure-login.net",
+    "subject": "RE: Your LinkedIn profile viewed 247 times - Verify account",
+    "body": "Hello Professional,\n\nYour LinkedIn profile has been viewed 247 times this week by recruiters at top companies including Google, Apple, and Amazon.\n\nHowever, we have detected that your account may be at risk. A recent login attempt from an unknown device was blocked.\n\nTo protect your career opportunities and verify your account:\n1. Log in at: https://linkedin-secure-login.net/verify\n2. Confirm your identity with your LinkedIn credentials\n3. Update your security settings\n\nFAILURE TO VERIFY WITHIN 24 HOURS WILL RESULT IN ACCOUNT SUSPENSION AND LOSS OF ALL CONNECTIONS.\n\nThis affects your ability to be contacted by the 247 recruiters currently viewing your profile.\n\nLinkedIn Security Team\n\nPS: We noticed your resume indicates strong experience. Reply to this email with an updated copy for verification purposes.",
+    "links": ["https://linkedin-secure-login.net/verify"],
+    "attachments": [],
+    "true_classification": "phishing",
+    "true_risk_level": "high",
+    "true_action": "report",
+    "tactics": ["urgency", "spoofing", "social_engineering", "greed", "fear", "credential_harvesting"],
+    "difficulty": "hard",
+    "history": [
+      {
+        "from": "notifications@linkedin.com",
+        "date": "Fri, 12 Jan 2024 08:00:00",
+        "body": "Your profile appeared in 12 searches this week."
+      },
+      {
+        "from": "admin@linkedin-secure-login.net",
+        "date": "Mon, 15 Jan 2024 14:22:00",
+        "body": "Your account security is at risk. Please verify immediately."
+      }
+    ]
+  }
+]

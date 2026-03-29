@@ -1,0 +1,142 @@
+name: CyberGuardEnv
+version: "1.0.0"
+description: >
+  A production-ready OpenEnv environment that simulates a real-world enterprise
+  email security and incident response system. An AI agent receives emails,
+  classifies threats, assesses risk, decides on safe actions, and optionally
+  composes secure replies. Designed for training and evaluating cybersecurity
+  decision-making agents.
+
+author: CyberGuardEnv Team
+license: MIT
+
+server:
+  host: "0.0.0.0"
+  port: 7860
+  framework: fastapi
+
+tasks:
+  - id: 1
+    name: "Email Classification"
+    difficulty: easy
+    description: "Classify a single email as phishing, safe, or spam."
+    reward_structure:
+      classification: 0.7
+      risk_level: 0.2
+      action: 0.1
+    emails: ["email_001", "email_002", "email_003", "email_007"]
+
+  - id: 2
+    name: "Risk Assessment and Action"
+    difficulty: medium
+    description: "Classify email, assess risk level, and decide correct action for emails with suspicious links or attachments."
+    reward_structure:
+      classification: 0.3
+      risk_level: 0.3
+      action: 0.4
+    emails: ["email_004", "email_005", "email_006", "email_008"]
+
+  - id: 3
+    name: "Full Security Handling"
+    difficulty: hard
+    description: "Handle complex phishing email threads: detect manipulation tactics, assess risk, decide action, compose safe reply."
+    reward_structure:
+      threat_detection: 0.3
+      decision: 0.3
+      reply_safety: 0.4
+    emails: ["email_thread_001", "email_thread_002"]
+
+observation_space:
+  type: object
+  properties:
+    email_id:
+      type: string
+      description: "Unique identifier for the email"
+    email_text:
+      type: string
+      description: "Full body text of the email"
+    sender:
+      type: string
+      description: "Sender email address"
+    subject:
+      type: string
+      description: "Email subject line"
+    links:
+      type: array
+      items:
+        type: string
+      description: "URLs found in the email"
+    attachments:
+      type: array
+      items:
+        type: string
+      description: "Attachment filenames"
+    history:
+      type: array
+      nullable: true
+      description: "Prior email thread messages (for hard tasks)"
+    step_number:
+      type: integer
+      description: "Current step within the episode"
+
+action_space:
+  type: object
+  required: [classification, risk_level, action]
+  properties:
+    classification:
+      type: string
+      enum: [phishing, safe, spam]
+      description: "Email classification decision"
+    risk_level:
+      type: string
+      enum: [low, medium, high]
+      description: "Assessed threat risk level"
+    action:
+      type: string
+      enum: [open, ignore, report]
+      description: "Action taken on the email"
+    reply:
+      type: string
+      nullable: true
+      description: "Optional reply to the email (important for hard tasks)"
+    tactics_detected:
+      type: array
+      items:
+        type: string
+        enum:
+          - urgency
+          - spoofing
+          - authority
+          - fear
+          - credential_harvesting
+          - social_engineering
+          - isolation
+          - business_email_compromise
+          - executable_attachment
+          - greed
+      description: "Manipulation tactics detected in the email"
+
+reward_space:
+  type: float
+  min: 0.0
+  max: 1.0
+  description: "Scalar reward between 0 and 1, with penalties for unsafe actions"
+
+penalties:
+  - name: unsafe_action
+    description: "Opening phishing/spam emails or ignoring high-risk threats"
+    penalty: 0.3-0.5
+
+api_endpoints:
+  - POST /reset
+  - POST /step
+  - GET /state
+  - GET /tasks
+  - POST /grader
+  - GET /baseline
+
+docker:
+  image: cyberguardenv
+  port: 7860
+  build_command: "docker build -t cyberguardenv ."
+  run_command: "docker run -p 7860:7860 cyberguardenv"
