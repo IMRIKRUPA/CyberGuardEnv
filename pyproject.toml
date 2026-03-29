@@ -2,12 +2,14 @@
 name = "cyberguardenv"
 version = "1.0.0"
 description = "OpenEnv environment for enterprise email security simulation"
+readme = "README.md"
+requires-python = ">=3.10"
 authors = [
     { name = "Kokkiligadda Imri Krupa" }
 ]
 dependencies = [
     "fastapi",
-    "uvicorn",
+    "uvicorn[standard]",
     "pydantic"
 ]
 
