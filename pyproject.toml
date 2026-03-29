@@ -1,0 +1,15 @@
+[project]
+name = "cyberguardenv"
+version = "1.0.0"
+description = "OpenEnv environment for enterprise email security simulation"
+authors = [
+    { name = "Kokkiligadda Imri Krupa" }
+]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic"
+]
+
+[tool.openenv]
+entrypoint = "main:app"
